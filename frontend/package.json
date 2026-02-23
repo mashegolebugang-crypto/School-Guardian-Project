@@ -1,0 +1,13 @@
+{
+  "name": "school-guardian-frontend",
+  "version": "1.0.0",
+  "description": "School Guardian Frontend",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080",
+    "build": "echo 'No build step required'"
+  },
+  "dependencies": {
+    "live-server": "^1.2.2"
+  }
+}
